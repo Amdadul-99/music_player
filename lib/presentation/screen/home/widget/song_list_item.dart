@@ -30,7 +30,7 @@ class SongListItem extends StatelessWidget {
               : Colors.transparent,
           shape: BoxShape.circle,
         ),
-        child: isSelected && isPlaying  //or ||
+        child: isSelected && isPlaying
             ? Icon(Icons.music_note, color: AppColors.accent)
             : Text(
           '${index + 1}',

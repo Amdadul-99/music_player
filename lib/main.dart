@@ -16,6 +16,7 @@ class MyApp extends StatelessWidget {
       providers: [ChangeNotifierProvider(create: (context) => MediaProvider())],
       child: MaterialApp(
         title: 'Music Player',
+        debugShowCheckedModeBanner: false,
         theme: ThemeData(
           colorScheme: .fromSeed(seedColor: Colors.deepPurple),
         ),
